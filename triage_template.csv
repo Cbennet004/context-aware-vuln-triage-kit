@@ -1,0 +1,5 @@
+Finding_ID,Title,Severity,CVSS_Score,CVSS_Vector,Affected_Asset,Asset_Criticality,Exploitability,Exposure_Level,Compliance_Impact,Business_Impact,Evidence_Summary,Recommended_Action,Remediation_Owner,Target_Due_Date,Status,Priority_Score,Notes
+
+
+VAT-001,Missing MFA for Admin Portal,Critical,9.1,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:M,Admin Portal,Critical,Easy,Internet-Facing,NIST CSF;PCI-DSS,Administrative account compromise and unauthorized access,Admin login observed without MFA enforcement,Enable MFA for all administrator accounts,IAM Team,2026-03-20,Open,95,Externally reachable admin function
+VAT-002,Outdated OpenSSL on Internal Web Server,High,7.5,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,Internal Web Server,High,Moderate,Internal,NIST CSF,Potential exposure of encrypted internal communications,Version review shows unsupported OpenSSL package,Upgrade OpenSSL to vendor-supported version,Infrastructure Team,2026-04-05,Open,72,Internal only but supports sensitive workflow
