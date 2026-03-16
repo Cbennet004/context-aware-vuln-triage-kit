@@ -1,0 +1,6 @@
+Raw_ID,Source,Title,Severity,CVSS_Score,Affected_Asset,Asset_Type,Network_Exposure,Known_Exploit_Available,Observed_Evidence,Initial_Recommendation
+RAW-001,External Review,Admin Portal Missing MFA,Critical,9.1,Admin Portal,Web Application,Internet-Facing,Yes,Administrator login flow did not require a second factor,Enable MFA for all privileged users
+RAW-002,Config Review,Unsupported OpenSSL Version,High,7.5,Internal Web Server,Server,Internal,No,Server package inventory shows outdated cryptographic library,Upgrade to a vendor-supported OpenSSL version
+RAW-003,Cloud Review,Public Storage Bucket,High,8.2,Customer Document Bucket,Cloud Storage,Internet-Facing,Yes,Bucket permissions allowed public read access,Restrict bucket access and review IAM policies
+RAW-004,IAM Review,Excessive Privileges for Service Account,Medium,6.8,CI/CD Service Account,Identity,Internal,No,Service account retained permissions beyond operational need,Apply least privilege and rotate credentials
+RAW-005,Patch Audit,Outdated VPN Appliance Firmware,Critical,9.4,Remote Access Gateway,Network Device,Internet-Facing,Yes,Firmware version matched vendor advisory for critical exposure,Upgrade firmware immediately and restrict external access
