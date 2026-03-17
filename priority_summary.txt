@@ -1,0 +1,15 @@
+AI-Assisted Vulnerability Risk Dashboard Summary
+==================================================
+
+Total Findings: 5
+
+CRITICAL: 3
+HIGH: 0
+MEDIUM: 2
+LOW: 0
+
+Interpretation:
+- CRITICAL findings require immediate action.
+- HIGH findings should be prioritized in the short term.
+- MEDIUM findings require planned remediation.
+- LOW findings may be monitored or bundled into later fixes.
